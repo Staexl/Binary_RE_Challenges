@@ -9,3 +9,6 @@
 
 # Allow PDF files only
 !*.pdf
+
+# Allow the project README
+!README.md
